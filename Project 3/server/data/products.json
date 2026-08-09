@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Noise-Cancelling Headphones",
+    "price": 299.99,
+    "description": "Premium over-ear headphones with active noise cancellation, 30-hour battery life, and Hi-Res audio support.",
+    "image": "/images/headphones.png",
+    "category": "Electronics",
+    "rating": 4.8,
+    "stock": 25
+  },
+  {
+    "id": 2,
+    "name": "Smart Fitness Watch",
+    "price": 199.99,
+    "description": "Advanced fitness tracker with GPS, heart rate monitoring, sleep tracking, and 7-day battery life.",
+    "image": "/images/watch.png",
+    "category": "Electronics",
+    "rating": 4.6,
+    "stock": 40
+  },
+  {
+    "id": 3,
+    "name": "Portable Bluetooth Speaker",
+    "price": 79.99,
+    "description": "Waterproof speaker with 360° sound, 12-hour playtime, and built-in microphone for calls.",
+    "image": "/images/speaker.png",
+    "category": "Electronics",
+    "rating": 4.5,
+    "stock": 60
+  },
+  {
+    "id": 4,
+    "name": "Classic Denim Jacket",
+    "price": 89.99,
+    "description": "Timeless denim jacket with a modern slim fit. Made from premium heavyweight cotton denim.",
+    "image": "/images/jacket.png",
+    "category": "Clothing",
+    "rating": 4.3,
+    "stock": 35
+  },
+  {
+    "id": 5,
+    "name": "Running Sneakers Pro",
+    "price": 149.99,
+    "description": "Lightweight running shoes with responsive cushioning, breathable mesh upper, and durable rubber outsole.",
+    "image": "/images/sneakers.png",
+    "category": "Clothing",
+    "rating": 4.7,
+    "stock": 50
+  },
+  {
+    "id": 6,
+    "name": "Merino Wool Sweater",
+    "price": 119.99,
+    "description": "Ultra-soft merino wool crew neck sweater. Temperature regulating and naturally odor resistant.",
+    "image": "/images/sweater.png",
+    "category": "Clothing",
+    "rating": 4.4,
+    "stock": 30
+  },
+  {
+    "id": 7,
+    "name": "Leather Crossbody Bag",
+    "price": 159.99,
+    "description": "Handcrafted genuine leather crossbody bag with adjustable strap, multiple compartments, and brass hardware.",
+    "image": "/images/bag.png",
+    "category": "Accessories",
+    "rating": 4.6,
+    "stock": 20
+  },
+  {
+    "id": 8,
+    "name": "Polarized Aviator Sunglasses",
+    "price": 69.99,
+    "description": "Classic aviator sunglasses with UV400 polarized lenses and lightweight titanium frame.",
+    "image": "/images/sunglasses.png",
+    "category": "Accessories",
+    "rating": 4.5,
+    "stock": 45
+  },
+  {
+    "id": 9,
+    "name": "Minimalist Mechanical Watch",
+    "price": 249.99,
+    "description": "Swiss-movement mechanical watch with sapphire crystal glass and Italian leather strap.",
+    "image": "/images/mech-watch.png",
+    "category": "Accessories",
+    "rating": 4.9,
+    "stock": 15
+  },
+  {
+    "id": 10,
+    "name": "Ceramic Pour-Over Coffee Set",
+    "price": 54.99,
+    "description": "Artisan ceramic dripper with thermal carafe. Brews the perfect cup every time.",
+    "image": "/images/coffee-set.png",
+    "category": "Home",
+    "rating": 4.7,
+    "stock": 55
+  },
+  {
+    "id": 11,
+    "name": "Aromatherapy Diffuser Lamp",
+    "price": 44.99,
+    "description": "Ultrasonic essential oil diffuser with warm LED ambient lighting and whisper-quiet operation.",
+    "image": "/images/diffuser.png",
+    "category": "Home",
+    "rating": 4.4,
+    "stock": 70
+  },
+  {
+    "id": 12,
+    "name": "Bamboo Desk Organizer",
+    "price": 39.99,
+    "description": "Sustainable bamboo desktop organizer with phone stand, pen holder, and cable management.",
+    "image": "/images/organizer.png",
+    "category": "Home",
+    "rating": 4.3,
+    "stock": 80
+  }
+]

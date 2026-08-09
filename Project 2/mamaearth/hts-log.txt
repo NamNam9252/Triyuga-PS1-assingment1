@@ -1,0 +1,603 @@
+HTTrack3.49-2+htsswf+htsjava launched on Thu, 18 Jun 2026 13:48:27 at https://mamaearth.in/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://mamaearth.in/ -O1 "S:\Triyuga\mamaearth" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+13:49:42	Error: 	"Bad Request" (400) at link https://www.googletagmanager.com/gtm.js?id= (from https://mamaearth.in/)
+13:59:30	Error: 	"Not Found" (404) at link https://mamaearth.in/product-category/ajax-loader.gif (from https://mamaearth.in/product-category/omg)
+13:59:59	Error: 	"Bad Request" (400) at link https://i0.wp.com/mamaearth.in/wp-content/uploads/2018/02/logo.jpg?fit=265%2C60&ssl=1 (from https://mamaearth.in/shop)
+14:00:00	Error: 	"Method Not Allowed" (405) at link https://mamaearth.in/blog/xmlrpc.php (from https://mamaearth.in/blog/)
+14:01:37	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/category/हिंदी/स्किन-केयर-हिंदी/ (from https://mamaearth.in/blog/)
+14:02:14	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/category/हिंदी/हेयर-केयर/ (from https://mamaearth.in/blog/)
+14:02:53	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/category/हिंदी/मेकअप/ (from https://mamaearth.in/blog/)
+14:06:23	Error: 	"Not Found" (404) at link https://mamaearth.in/product/ubtan-nourishing-bathing-soap-with-turmeric-saffron-375g (from https://mamaearth.in/blog/)
+14:06:23	Error: 	"Not Found" (404) at link https://mamaearth.in/product/charcoal-nourishing-bathing-soap-with-charcoal-and-mint-for-deep-cleansing-5x75g (from https://mamaearth.in/blog/)
+14:13:27	Error: 	Unable to save file S:/Triyuga/mamaearth/mamaearth.in/blog/category/हिंदी/feed/index.html: No such file or directory
+14:13:27	Warning: 	file not stored in cache due to bogus state (broken size, expected 6926 got 0): https://mamaearth.in/blog/category/हिंदी/feed/
+14:30:14	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=18266
+14:30:14	Warning: 	File has moved from https://mamaearth.in/blog/?p=18266 to https://mamaearth.in/blog/muhase-ke-liye-sabse-achi-cream/
+14:30:41	Warning: 	Moved Permanently for https://mamaearth.in/blog/salicylic-acid-for-skin/
+14:30:41	Warning: 	File has moved from https://mamaearth.in/blog/salicylic-acid-for-skin/ to https://mamaearth.in/product-category/salicylic-acid-products
+14:31:09	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/क्रीम/ (from https://mamaearth.in/blog/muhase-ke-liye-sabse-achi-cream/)
+14:31:09	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/पिंपल्स/ (from https://mamaearth.in/blog/muhase-ke-liye-sabse-achi-cream/)
+14:31:09	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/मुँहासे/ (from https://mamaearth.in/blog/muhase-ke-liye-sabse-achi-cream/)
+14:31:13	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/मुहांसे-और-पिंपल्स/ (from https://mamaearth.in/blog/muhase-ke-liye-sabse-achi-cream/)
+14:31:14	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/मुंहासों-के-लक्षण/ (from https://mamaearth.in/blog/muhase-ke-liye-sabse-achi-cream/)
+14:31:14	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/मामाअर्थ-विटामिन-सी-सीरम/ (from https://mamaearth.in/blog/muhase-ke-liye-sabse-achi-cream/)
+14:31:51	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=18347
+14:31:51	Warning: 	File has moved from https://mamaearth.in/blog/?p=18347 to https://mamaearth.in/blog/sabun-ke-fayde/
+14:31:52	Error: 	"Not Found" (404) at link https://mamaearth.in/product/ubtan-nourishing-bathing-soap-with-turmeric-saffron-375g?utm_source=GSO&utm_medium=ME+Blog&utm_campaign=ME+SEO?utm_source=google-seo&utm_medium=blog&utm_campaign=Blog+Users (from https://mamaearth.in/blog/sabun-ke-fayde/)
+14:31:52	Error: 	"Not Found" (404) at link https://mamaearth.in/product/ubtan-nourishing-bathing-soap-with-turmeric-saffron-375g?utm_source=GSO&utm_medium=ME+Blog&utm_campaign=ME+SEO (from https://mamaearth.in/blog/sabun-ke-fayde/)
+14:31:55	Error: 	"Not Found" (404) at link https://mamaearth.in/product/tea-tree-nourishing-bathing-soap-with-tea-tree-and-neem-for-skin-purification-5x75g?utm_source=GSO&utm_medium=ME+Blog&utm_campaign=ME+SEO&utm_campaign=Blog+Users (from https://mamaearth.in/blog/sabun-ke-fayde/)
+14:31:55	Error: 	"Not Found" (404) at link https://mamaearth.in/product/tea-tree-nourishing-bathing-soap-with-tea-tree-and-neem-for-skin-purification-5x75g?utm_source=GSO&utm_medium=ME+Blog&utm_campaign=ME+SEO (from https://mamaearth.in/blog/sabun-ke-fayde/)
+14:32:47	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/एलर्जी-का-साबुन/ (from https://mamaearth.in/blog/sabun-ke-fayde/)
+14:32:47	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/गोरे-होने-का-साबुन/ (from https://mamaearth.in/blog/sabun-ke-fayde/)
+14:32:47	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/नहाने-का-साबुन/ (from https://mamaearth.in/blog/sabun-ke-fayde/)
+14:32:47	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/पसीने-की-बदबू-दूर-करने-वाल/ (from https://mamaearth.in/blog/sabun-ke-fayde/)
+14:32:47	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/फेस-साबुन/ (from https://mamaearth.in/blog/sabun-ke-fayde/)
+14:32:47	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/बेस्ट-साबुन/ (from https://mamaearth.in/blog/sabun-ke-fayde/)
+14:32:47	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/साबुन/ (from https://mamaearth.in/blog/sabun-ke-fayde/)
+14:33:07	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=18194
+14:33:07	Warning: 	File has moved from https://mamaearth.in/blog/?p=18194 to https://mamaearth.in/blog/chehre-par-kale-dhabbon-ke-karan/
+14:33:37	Warning: 	Moved Permanently for https://mamaearth.in/blog/black-spot-on-skin/
+14:33:37	Warning: 	File has moved from https://mamaearth.in/blog/black-spot-on-skin/ to https://mamaearth.in/blog/black-spot-on-face/
+14:34:26	Warning: 	Moved Permanently for https://mamaearth.in/blog/pigmentation-face-wash/
+14:34:26	Warning: 	File has moved from https://mamaearth.in/blog/pigmentation-face-wash/ to https://mamaearth.in/blog/cleanser-for-pigmentation/
+14:34:41	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/उपाय/ (from https://mamaearth.in/blog/chehre-par-kale-dhabbon-ke-karan/)
+14:34:42	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/काले-धब्बे/ (from https://mamaearth.in/blog/chehre-par-kale-dhabbon-ke-karan/)
+14:34:42	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/खुजली/ (from https://mamaearth.in/blog/chehre-par-kale-dhabbon-ke-karan/)
+14:34:46	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/त्वचा/ (from https://mamaearth.in/blog/chehre-par-kale-dhabbon-ke-karan/)
+14:34:46	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/मेलेनिन/ (from https://mamaearth.in/blog/chehre-par-kale-dhabbon-ke-karan/)
+14:35:13	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=18068
+14:35:13	Warning: 	File has moved from https://mamaearth.in/blog/?p=18068 to https://mamaearth.in/blog/baal-jhadna-kaise-roke/
+14:37:39	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/बाल/ (from https://mamaearth.in/blog/baal-jhadna-kaise-roke/)
+14:37:39	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/बाल-उगाना/ (from https://mamaearth.in/blog/baal-jhadna-kaise-roke/)
+14:37:39	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/बाल-झड़ना/ (from https://mamaearth.in/blog/baal-jhadna-kaise-roke/)
+14:37:39	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/बाल-झड़ने-के-लक्षण/ (from https://mamaearth.in/blog/baal-jhadna-kaise-roke/)
+14:37:39	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/बालों-की-देखभाल/ (from https://mamaearth.in/blog/baal-jhadna-kaise-roke/)
+14:37:39	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/बालों-की-देखभाल-के-घरेलू-न/ (from https://mamaearth.in/blog/baal-jhadna-kaise-roke/)
+14:37:52	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=18488
+14:37:52	Warning: 	File has moved from https://mamaearth.in/blog/?p=18488 to https://mamaearth.in/blog/dandruff-ka-rambaan-ilaaz/
+14:38:17	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/डैंड्रफ/ (from https://mamaearth.in/blog/dandruff-ka-rambaan-ilaaz/)
+14:38:17	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/डैंड्रफ-शैम्पू/ (from https://mamaearth.in/blog/dandruff-ka-rambaan-ilaaz/)
+14:38:17	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/रूसी/ (from https://mamaearth.in/blog/dandruff-ka-rambaan-ilaaz/)
+14:38:37	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=18401
+14:38:37	Warning: 	File has moved from https://mamaearth.in/blog/?p=18401 to https://mamaearth.in/blog/sabse-acchi-lipstick/
+14:38:51	Warning: 	Retry after error 500 (Internal Server Error) at link https://mamaearth.in/product/mamaearth-rose-tinted-100-natural-lip-balm-with-rose-oil-and-castor-oil-2-g-1 (from https://mamaearth.in/blog/sabse-acchi-lipstick/)
+14:38:58	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/न्यूड-लिपस्टिक/ (from https://mamaearth.in/blog/sabse-acchi-lipstick/)
+14:38:58	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/मैट-लिपस्टिक/ (from https://mamaearth.in/blog/sabse-acchi-lipstick/)
+14:38:58	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/लिक्विड-लिपस्टिक/ (from https://mamaearth.in/blog/sabse-acchi-lipstick/)
+14:38:58	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/लिपस्टिक/ (from https://mamaearth.in/blog/sabse-acchi-lipstick/)
+14:38:58	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/लिपस्टिक-के-फायदे/ (from https://mamaearth.in/blog/sabse-acchi-lipstick/)
+14:38:58	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/वाटरप्रूफ-लिपस्टिक/ (from https://mamaearth.in/blog/sabse-acchi-lipstick/)
+14:39:29	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=18862
+14:39:29	Warning: 	File has moved from https://mamaearth.in/blog/?p=18862 to https://mamaearth.in/blog/sawli-skin-ke-liye-best-foundation/
+14:39:49	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/फाउंडेशन/ (from https://mamaearth.in/blog/sawli-skin-ke-liye-best-foundation/)
+14:39:49	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/सांवली-स्किन/ (from https://mamaearth.in/blog/sawli-skin-ke-liye-best-foundation/)
+14:40:08	Warning: 	Retry after error 500 (Internal Server Error) at link https://mamaearth.in/product/ajax-loader.gif (from https://mamaearth.in/product/tea-tree-face-wash)
+14:40:10	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27827
+14:40:10	Warning: 	File has moved from https://mamaearth.in/blog/?p=27827 to https://mamaearth.in/blog/safe-hand-cream-for-new-moms-flaky-fingers/
+14:40:16	Warning: 	Moved Permanently for https://mamaearth.in/blog/one-sided-melasma-during-pregnancy-causes-and-safe-treatments-2/
+14:40:16	Warning: 	File has moved from https://mamaearth.in/blog/one-sided-melasma-during-pregnancy-causes-and-safe-treatments-2/ to https://mamaearth.in/blog/one-sided-melasma-during-pregnancy-causes-and-safe-treatments/
+14:40:20	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27763
+14:40:20	Warning: 	File has moved from https://mamaearth.in/blog/?p=27763 to https://mamaearth.in/blog/double-cleansing-for-lightweight-water-based-sunscreens-hinglish/
+14:40:41	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27783
+14:40:41	Warning: 	File has moved from https://mamaearth.in/blog/?p=27783 to https://mamaearth.in/blog/budget-sunscreen-routine-for-freckles-under-500-hinglish/
+14:40:49	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27785
+14:40:49	Warning: 	File has moved from https://mamaearth.in/blog/?p=27785 to https://mamaearth.in/blog/quick-winter-skincare-routine-new-moms-indoor-heating-hinglish/
+14:40:52	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27701
+14:40:52	Warning: 	File has moved from https://mamaearth.in/blog/?p=27701 to https://mamaearth.in/blog/one-sided-melasma-during-pregnancy-causes-and-safe-treatments-hinglish-2/
+14:41:05	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27697
+14:41:05	Warning: 	File has moved from https://mamaearth.in/blog/?p=27697 to https://mamaearth.in/blog/skipping-sunscreen-daily-effects-indian-skin-hinglish-2/
+14:41:05	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27830
+14:41:05	Warning: 	File has moved from https://mamaearth.in/blog/?p=27830 to https://mamaearth.in/blog/pregnancy-safe-mineral-sunscreen-acne-prone-skin-hinglish/
+14:41:16	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27832
+14:41:16	Warning: 	File has moved from https://mamaearth.in/blog/?p=27832 to https://mamaearth.in/blog/best-fragrance-free-lightweight-sunscreen-sensitive-skin-hinglish/
+14:41:18	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27814
+14:41:18	Warning: 	File has moved from https://mamaearth.in/blog/?p=27814 to https://mamaearth.in/blog/firstcry-genuine-sunscreen-verification-tips/
+14:41:18	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27815
+14:41:18	Warning: 	File has moved from https://mamaearth.in/blog/?p=27815 to https://mamaearth.in/blog/how-to-report-fake-sunscreen-firstcry/
+14:41:18	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27816
+14:41:18	Warning: 	File has moved from https://mamaearth.in/blog/?p=27816 to https://mamaearth.in/blog/buying-genuine-sunscreen-official-website-vs-pharmacy-apps/
+14:41:22	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27818
+14:41:22	Warning: 	File has moved from https://mamaearth.in/blog/?p=27818 to https://mamaearth.in/blog/spotting-fake-pharma-sunscreens-online/
+14:41:25	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27819
+14:41:25	Warning: 	File has moved from https://mamaearth.in/blog/?p=27819 to https://mamaearth.in/blog/refund-steps-fake-sunscreen-verification/
+14:41:25	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27820
+14:41:25	Warning: 	File has moved from https://mamaearth.in/blog/?p=27820 to https://mamaearth.in/blog/best-brightening-matte-sunscreen-acne-prone-skin/
+14:41:25	Warning: 	Retry after error 500 (Internal Server Error) at link https://mamaearth.in/product/rice-sunscreen-gel (from https://mamaearth.in/blog/best-brightening-matte-sunscreen-acne-prone-skin/)
+14:41:25	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27792
+14:41:25	Warning: 	File has moved from https://mamaearth.in/blog/?p=27792 to https://mamaearth.in/blog/simple-two-step-routine-pcos-sunspots/
+14:42:17	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27793
+14:42:17	Warning: 	File has moved from https://mamaearth.in/blog/?p=27793 to https://mamaearth.in/blog/mineral-vs-chemical-sunscreen-sensitive-skin-wrinkles/
+14:42:18	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27794
+14:42:18	Warning: 	File has moved from https://mamaearth.in/blog/?p=27794 to https://mamaearth.in/blog/5-minute-hydrating-skincare-routine-new-moms-dry-climate/
+14:42:20	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27795
+14:42:20	Warning: 	File has moved from https://mamaearth.in/blog/?p=27795 to https://mamaearth.in/blog/budget-winter-skincare-routine-dry-skin/
+14:42:23	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27796
+14:42:23	Warning: 	File has moved from https://mamaearth.in/blog/?p=27796 to https://mamaearth.in/blog/gentle-cleanser-hard-water-dry-climate-transition/
+14:42:26	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27797
+14:42:26	Warning: 	File has moved from https://mamaearth.in/blog/?p=27797 to https://mamaearth.in/blog/safe-3-step-pregnancy-skincare-routine-melasma/
+14:42:41	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=19409
+14:42:41	Warning: 	File has moved from https://mamaearth.in/blog/?p=19409 to https://mamaearth.in/blog/sabse-acha-face-wash/
+14:43:16	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/चेहरा/ (from https://mamaearth.in/blog/sabse-acha-face-wash/)
+14:43:16	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/फेस-वॉश/ (from https://mamaearth.in/blog/sabse-acha-face-wash/)
+14:43:33	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=15882
+14:43:33	Warning: 	File has moved from https://mamaearth.in/blog/?p=15882 to https://mamaearth.in/blog/remove-tan-from-hands-and-legs/
+14:44:56	Warning: 	Moved Permanently for https://mamaearth.in/blog/apply-the-foundation-on-the-face/
+14:44:56	Warning: 	File has moved from https://mamaearth.in/blog/apply-the-foundation-on-the-face/ to https://mamaearth.in/blog/how-to-apply-foundation-on-face/
+14:45:16	Warning: 	Moved Permanently for https://mamaearth.in/blog/pimple-cream/
+14:45:16	Warning: 	File has moved from https://mamaearth.in/blog/pimple-cream/ to https://mamaearth.in/blog/best-cream-to-remove-pimple-marks-fast/
+15:04:24	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/मामाअर्थ-फेस-सीरम/ (from https://mamaearth.in/blog/category/product/)
+15:04:29	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/मामाअर्थ-चारकोल-ब्लैक-लॉ/ (from https://mamaearth.in/blog/category/product/)
+15:04:29	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/मॉइस्चराइजिंग-सोप/ (from https://mamaearth.in/blog/category/product/)
+15:04:29	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/मामाअर्थ-अनियन-कंडीशनर/ (from https://mamaearth.in/blog/category/product/)
+15:04:29	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/मामाअर्थ-मुल्तानी-मिट्टी/ (from https://mamaearth.in/blog/category/product/)
+15:04:33	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/उबटन-फोमिंग-फेस-वाश/ (from https://mamaearth.in/blog/category/product/)
+15:04:33	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/मामाअर्थ-उबटन-फेस-स्क्रब/ (from https://mamaearth.in/blog/category/product/)
+15:04:33	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/राइस-सनस्क्रीन-जेल/ (from https://mamaearth.in/blog/category/product/)
+15:04:33	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/मामाअर्थ-ब्लेमिश-क्रीम/ (from https://mamaearth.in/blog/category/product/)
+15:04:33	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/मामाअर्थ-चारकोल-फेसवॉश/ (from https://mamaearth.in/blog/category/product/)
+15:04:33	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/मुल्तानी-मिट्टी-फेस-वाश/ (from https://mamaearth.in/blog/category/product/)
+15:04:33	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/कर्ड-स्मूथनिंग/ (from https://mamaearth.in/blog/category/product/)
+15:04:33	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/भृंगआंवला-शैम्पू/ (from https://mamaearth.in/blog/category/product/)
+15:04:33	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/मामाअर्थ-हाइड्राजेल/ (from https://mamaearth.in/blog/category/product/)
+15:04:33	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/मामाअर्थ-मिल्की-सॉफ्ट/ (from https://mamaearth.in/blog/category/product/)
+15:04:33	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/मामाअर्थ-राइस-फेस-वाश/ (from https://mamaearth.in/blog/category/product/)
+15:04:33	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/मामाअर्थ-आई-क्रीम/ (from https://mamaearth.in/blog/category/product/)
+15:04:33	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/मामाअर्थ-उबटन-फेस-मास्क-फ/ (from https://mamaearth.in/blog/category/product/)
+15:04:33	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/मामाअर्थ-विटामिन-स-डेली-ग/ (from https://mamaearth.in/blog/category/product/)
+15:05:25	Warning: 	Retry after error -4 (Incorrect length (0 Bytes, 6926 expected)) at link https://mamaearth.in/blog/category/हिंदी/feed/ (from https://mamaearth.in/blog/category/हिंदी/)
+15:06:19	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27798
+15:06:19	Warning: 	File has moved from https://mamaearth.in/blog/?p=27798 to https://mamaearth.in/blog/affordable-3-step-skincare-routine-dry-skin-ac-room/
+15:06:19	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27799
+15:06:19	Warning: 	File has moved from https://mamaearth.in/blog/?p=27799 to https://mamaearth.in/blog/3-step-minimal-skincare-routine-guide/
+15:06:19	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27800
+15:06:19	Warning: 	File has moved from https://mamaearth.in/blog/?p=27800 to https://mamaearth.in/blog/basic-3-step-skincare-routine-vs-10-step-korean-routine/
+15:06:21	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27801
+15:06:21	Warning: 	File has moved from https://mamaearth.in/blog/?p=27801 to https://mamaearth.in/blog/3-step-morning-skincare-routine-new-moms-acne/
+15:06:21	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27802
+15:06:21	Warning: 	File has moved from https://mamaearth.in/blog/?p=27802 to https://mamaearth.in/blog/lactic-acid-serum-vs-professional-peel-sensitive-skin/
+15:06:23	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27803
+15:06:23	Warning: 	File has moved from https://mamaearth.in/blog/?p=27803 to https://mamaearth.in/blog/3-step-skincare-routine-twice-a-day-cleansing/
+15:06:23	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27804
+15:06:23	Warning: 	File has moved from https://mamaearth.in/blog/?p=27804 to https://mamaearth.in/blog/daily-shampoo-with-hair-sunscreen-facts/
+15:06:25	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27805
+15:06:25	Warning: 	File has moved from https://mamaearth.in/blog/?p=27805 to https://mamaearth.in/blog/night-shift-dull-skin-early-fine-lines-repair/
+15:06:26	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27806
+15:06:26	Warning: 	File has moved from https://mamaearth.in/blog/?p=27806 to https://mamaearth.in/blog/beginner-routine-fade-acne-marks-sensitive-skin/
+15:06:28	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27807
+15:06:28	Warning: 	File has moved from https://mamaearth.in/blog/?p=27807 to https://mamaearth.in/blog/post-acne-marks-fading-timeline-serums/
+15:06:28	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27808
+15:06:28	Warning: 	File has moved from https://mamaearth.in/blog/?p=27808 to https://mamaearth.in/blog/pregnancy-first-trimester-skipped-sunscreen-dullness-recovery/
+15:06:30	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27809
+15:06:30	Warning: 	File has moved from https://mamaearth.in/blog/?p=27809 to https://mamaearth.in/blog/prevent-pigmentation-returning-minimal-budget-routine/
+15:06:31	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27810
+15:06:31	Warning: 	File has moved from https://mamaearth.in/blog/?p=27810 to https://mamaearth.in/blog/mixing-moisturizer-and-sunscreen-absorption-guide/
+15:06:33	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27811
+15:06:33	Warning: 	File has moved from https://mamaearth.in/blog/?p=27811 to https://mamaearth.in/blog/does-sunscreen-block-skin-healing-and-skincare-absorption/
+15:06:33	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=28188
+15:06:33	Warning: 	File has moved from https://mamaearth.in/blog/?p=28188 to https://mamaearth.in/blog/sunscreen-reapplication-sponge-vs-fingers-over-makeup-hinglish/
+15:06:33	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=28224
+15:06:33	Warning: 	File has moved from https://mamaearth.in/blog/?p=28224 to https://mamaearth.in/blog/pregnancy-safe-sweat-resistant-sunscreen-summer-hinglish/
+15:06:34	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=28228
+15:06:34	Warning: 	File has moved from https://mamaearth.in/blog/?p=28228 to https://mamaearth.in/blog/sunscreen-reapplication-guide-for-busy-new-moms-hinglish/
+15:06:34	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27707
+15:06:34	Warning: 	File has moved from https://mamaearth.in/blog/?p=27707 to https://mamaearth.in/blog/left-cheek-pigmentation-sleep-pattern-causes/
+15:06:34	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=28184
+15:06:34	Warning: 	File has moved from https://mamaearth.in/blog/?p=28184 to https://mamaearth.in/blog/gel-sunscreen-vs-thick-cream-protection-sensitive-skin-hinglish/
+15:06:36	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=28182
+15:06:36	Warning: 	File has moved from https://mamaearth.in/blog/?p=28182 to https://mamaearth.in/blog/lightweight-mineral-sunscreen-pregnancy-first-trimester-hinglish/
+15:07:04	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=28013
+15:07:04	Warning: 	File has moved from https://mamaearth.in/blog/?p=28013 to https://mamaearth.in/blog/budget-sunscreen-spf-50-certifications-guide/
+15:07:10	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=28432
+15:07:10	Warning: 	File has moved from https://mamaearth.in/blog/?p=28432 to https://mamaearth.in/blog/best-face-wash-in-india-for-oily-dry-combination-skin/
+15:07:29	Warning: 	Moved Permanently for https://mamaearth.in/blog/lip-care-tips/
+15:07:29	Warning: 	File has moved from https://mamaearth.in/blog/lip-care-tips/ to https://mamaearth.in/blog/lip-care-routine/
+15:07:35	Warning: 	Moved Permanently for https://mamaearth.in/blog/hair-loss-treatment/
+15:07:35	Warning: 	File has moved from https://mamaearth.in/blog/hair-loss-treatment/ to https://mamaearth.in/blog/hair-fall-treatment/
+15:07:38	Warning: 	Moved Permanently for https://mamaearth.in/blog/oily-skin-care-routine/
+15:07:38	Warning: 	File has moved from https://mamaearth.in/blog/oily-skin-care-routine/ to https://mamaearth.in/blog/oily-skin-care-routine-2026/
+15:07:53	Warning: 	Moved Permanently for https://mamaearth.in/blog/acne-types-treatment/
+15:07:53	Warning: 	File has moved from https://mamaearth.in/blog/acne-types-treatment/ to https://mamaearth.in/blog/how-to-remove-acne-marks/
+15:08:00	Warning: 	Moved Permanently for https://mamaearth.in/blog/best-hair-mask-in-india/
+15:08:00	Warning: 	File has moved from https://mamaearth.in/blog/best-hair-mask-in-india/ to https://mamaearth.in/blog/what-is-hair-mask/
+15:08:16	Warning: 	Moved Permanently for https://mamaearth.in/blog/best-serum-for-glowing-skin-in-india/
+15:08:16	Warning: 	File has moved from https://mamaearth.in/blog/best-serum-for-glowing-skin-in-india/ to https://mamaearth.in/blog/serum-for-skin-in-india/
+15:08:22	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27754
+15:08:22	Warning: 	File has moved from https://mamaearth.in/blog/?p=27754 to https://mamaearth.in/blog/retinol-benefits-for-your-skin-and-face/
+15:10:37	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=23838
+15:10:37	Warning: 	File has moved from https://mamaearth.in/blog/?p=23838 to https://mamaearth.in/blog/how-to-use-rosemary-oil-for-hair-4-smart-proven-ways/
+15:13:09	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=23091
+15:13:09	Warning: 	File has moved from https://mamaearth.in/blog/?p=23091 to https://mamaearth.in/blog/what-is-rosemary-oil/
+15:13:10	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27646
+15:13:10	Warning: 	File has moved from https://mamaearth.in/blog/?p=27646 to https://mamaearth.in/blog/why-hair-fall-increase/
+15:13:11	Warning: 	Retry after error 500 (Internal Server Error) at link https://mamaearth.in/product/hibiscus-shampoo-for-hair-damage-repair-250ml (from https://mamaearth.in/blog/why-hair-fall-increase/)
+15:13:37	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27623
+15:13:37	Warning: 	File has moved from https://mamaearth.in/blog/?p=27623 to https://mamaearth.in/blog/protecting-hair-from-sun-damage/
+15:14:01	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27617
+15:14:01	Warning: 	File has moved from https://mamaearth.in/blog/?p=27617 to https://mamaearth.in/blog/best-shampoo-for-sweaty-scalp-2026/
+15:14:12	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27612
+15:14:12	Warning: 	File has moved from https://mamaearth.in/blog/?p=27612 to https://mamaearth.in/blog/anti-dandruff-shampoos-2026/
+15:14:23	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=12647
+15:14:23	Warning: 	File has moved from https://mamaearth.in/blog/?p=12647 to https://mamaearth.in/blog/shampoo-and-conditioner/
+15:14:59	Warning: 	Moved Permanently for https://mamaearth.in/blog/niacinamide-serum-benefits-for-skin/
+15:14:59	Warning: 	File has moved from https://mamaearth.in/blog/niacinamide-serum-benefits-for-skin/ to https://mamaearth.in/blog/benefits-of-niacinamide-for-skin/
+15:15:04	Warning: 	Moved Permanently for https://mamaearth.in/blog/rice-water-for-skin-benefits/
+15:15:04	Warning: 	File has moved from https://mamaearth.in/blog/rice-water-for-skin-benefits/ to https://mamaearth.in/product-category/rice-range
+15:15:08	Warning: 	Moved Permanently for https://mamaearth.in/blog/rose-water-for-glowing-skin/
+15:15:08	Warning: 	File has moved from https://mamaearth.in/blog/rose-water-for-glowing-skin/ to https://mamaearth.in/product-category/rose-water-products
+15:15:23	Warning: 	Moved Permanently for https://mamaearth.in/blog/natural-skin-lightening-cream/
+15:15:23	Warning: 	File has moved from https://mamaearth.in/blog/natural-skin-lightening-cream/ to https://mamaearth.in/blog/best-skin-lightening-cream-in-india/
+15:15:29	Warning: 	Moved Permanently for https://mamaearth.in/blog/washing-liquid-detergent/
+15:15:29	Warning: 	File has moved from https://mamaearth.in/blog/washing-liquid-detergent/ to https://mamaearth.in/blog/best-liquid-detergent-for-babies/
+15:15:36	Warning: 	Moved Permanently for https://mamaearth.in/blog/lip-balm-for-men-and-women/
+15:15:36	Warning: 	File has moved from https://mamaearth.in/blog/lip-balm-for-men-and-women/ to https://mamaearth.in/blog/best-lip-balm-for-dark-lips/
+15:15:36	Warning: 	Moved Permanently for https://mamaearth.in/blog/concealer-for-makeup/
+15:15:36	Warning: 	File has moved from https://mamaearth.in/blog/concealer-for-makeup/ to https://mamaearth.in/blog/how-to-use-concealer/
+15:15:40	Warning: 	Moved Permanently for https://mamaearth.in/blog/lipstick-color-shades/
+15:15:40	Warning: 	File has moved from https://mamaearth.in/blog/lipstick-color-shades/ to https://mamaearth.in/blog/best-lipstick-color-for-fair-skin/
+15:15:45	Warning: 	Moved Permanently for https://mamaearth.in/blog/lip-care-routine-2/
+15:15:45	Warning: 	File has moved from https://mamaearth.in/blog/lip-care-routine-2/ to https://mamaearth.in/blog/lip-care/
+15:15:46	Warning: 	Moved Permanently for https://mamaearth.in/blog/red-glossy-lips/
+15:15:46	Warning: 	File has moved from https://mamaearth.in/blog/red-glossy-lips/ to https://mamaearth.in/blog/glossy-lips/
+15:16:02	Warning: 	Moved Permanently for https://mamaearth.in/blog/apple-cider-vinegar-for-hair/
+15:16:02	Warning: 	File has moved from https://mamaearth.in/blog/apple-cider-vinegar-for-hair/ to https://mamaearth.in/blog/apple-cider-vinegar-for-hair-benefits/
+15:16:13	Warning: 	Moved Permanently for https://mamaearth.in/blog/beauty-tips-2/
+15:16:13	Warning: 	File has moved from https://mamaearth.in/blog/beauty-tips-2/ to https://mamaearth.in/blog/beauty-tips-for-face/
+15:16:36	Warning: 	Moved Permanently for https://mamaearth.in/blog/pimple-face-wash/
+15:16:36	Warning: 	File has moved from https://mamaearth.in/blog/pimple-face-wash/ to https://mamaearth.in/blog/best-pimple-clear-face-wash/
+15:16:52	Warning: 	Moved Permanently for https://mamaearth.in/blog/5-step-skincare-routine-for-your-combination-type-skin/
+15:16:52	Warning: 	File has moved from https://mamaearth.in/blog/5-step-skincare-routine-for-your-combination-type-skin/ to https://mamaearth.in/blog/combination-skin/
+15:17:31	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=25423
+15:17:31	Warning: 	File has moved from https://mamaearth.in/blog/?p=25423 to https://mamaearth.in/blog/how-to-apply-curd-on-hair/
+15:17:39	Warning: 	Moved Permanently for https://mamaearth.in/blog/exploring-natural-ways-to-make-your-hair-strong-healthy/
+15:17:39	Warning: 	File has moved from https://mamaearth.in/blog/exploring-natural-ways-to-make-your-hair-strong-healthy/ to https://mamaearth.in/blog/how-to-make-hair-strong/
+15:17:47	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=22083
+15:17:47	Warning: 	File has moved from https://mamaearth.in/blog/?p=22083 to https://mamaearth.in/blog/wheat-germ-oil/
+15:20:39	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=10740
+15:20:39	Warning: 	File has moved from https://mamaearth.in/blog/?p=10740 to https://mamaearth.in/blog/hair-serum-benefits/
+15:20:40	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/o/n/onion-hair-serum-_-onion-hair-oil_r0cve2co4dbojm9f.jpg?auto=format&fit=crop&w=683&auto=compress (from https://mamaearth.in/blog/hair-serum-benefits/)
+15:20:43	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/o/n/onion-scalp-serum-1.jpg?auto=format&fit=crop&w=332&auto=compress (from https://mamaearth.in/blog/hair-serum-benefits/)
+15:21:56	Warning: 	Moved Permanently for https://mamaearth.in/blog/hair-smoothening/
+15:21:56	Warning: 	File has moved from https://mamaearth.in/blog/hair-smoothening/ to https://mamaearth.in/product-category/hair-smoothening-products
+15:23:24	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=8226
+15:23:24	Warning: 	File has moved from https://mamaearth.in/blog/?p=8226 to https://mamaearth.in/blog/bhringraj-oil-benefits/
+15:23:55	Warning: 	Moved Permanently for https://mamaearth.in/blog/benefits-of-vitamin-e-for-skin/
+15:23:55	Warning: 	File has moved from https://mamaearth.in/blog/benefits-of-vitamin-e-for-skin/ to https://mamaearth.in/blog/vitamin-e-benefits-for-skin/
+15:24:11	Warning: 	Moved Permanently for https://mamaearth.in/blog/a-beginners-guide-to-choosing-an-underarm-whitening-cream/
+15:24:11	Warning: 	File has moved from https://mamaearth.in/blog/a-beginners-guide-to-choosing-an-underarm-whitening-cream/ to https://mamaearth.in/blog/best-underarm-whitening-cream/
+15:24:13	Warning: 	Moved Permanently for https://mamaearth.in/blog/lipstick-shades-for-indian-skin/
+15:24:13	Warning: 	File has moved from https://mamaearth.in/blog/lipstick-shades-for-indian-skin/ to https://mamaearth.in/blog/lipstick-color-for-indian-skin/
+15:24:13	Warning: 	Moved Permanently for https://mamaearth.in/blog/benefits-of-rice-water-for-hair/
+15:24:13	Warning: 	File has moved from https://mamaearth.in/blog/benefits-of-rice-water-for-hair/ to https://mamaearth.in/blog/how-to-use-rice-water-for-hair/
+15:24:16	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=7116
+15:24:16	Warning: 	File has moved from https://mamaearth.in/blog/?p=7116 to https://mamaearth.in/blog/benefits-of-almonds-for-hair/
+15:24:47	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=15335
+15:24:47	Warning: 	File has moved from https://mamaearth.in/blog/?p=15335 to https://mamaearth.in/blog/how-to-apply-serum-to-hair/
+15:25:14	Warning: 	Moved Permanently for https://mamaearth.in/blog/bath-soap/
+15:25:14	Warning: 	File has moved from https://mamaearth.in/blog/bath-soap/ to https://mamaearth.in/blog/best-bath-soap/
+15:25:26	Warning: 	Moved Permanently for https://mamaearth.in/blog/best-soap-for-skin-brightening/
+15:25:26	Warning: 	File has moved from https://mamaearth.in/blog/best-soap-for-skin-brightening/ to https://mamaearth.in/blog/which-soap-is-best-for-skin-whitening/
+15:25:32	Warning: 	Moved Permanently for https://mamaearth.in/blog/serum-for-face/
+15:25:32	Warning: 	File has moved from https://mamaearth.in/blog/serum-for-face/ to https://mamaearth.in/blog/what-is-face-serum/
+15:27:03	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=9923
+15:27:03	Warning: 	File has moved from https://mamaearth.in/blog/?p=9923 to https://mamaearth.in/blog/shikakai-benefits-for-hair/
+15:27:05	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/b/h/bhringamla_oil_2.jpg?auto=format&fit=crop&w=683&auto=compress (from https://mamaearth.in/blog/shikakai-benefits-for-hair/)
+15:27:06	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/b/h/bhringamla_shampoo_1.jpg?auto=format&fit=crop&w=332&auto=compress (from https://mamaearth.in/blog/shikakai-benefits-for-hair/)
+15:27:06	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/b/h/bhringamla_conditioner_1.jpg?auto=format&fit=crop&w=683&auto=compress (from https://mamaearth.in/blog/shikakai-benefits-for-hair/)
+15:27:09	Warning: 	Moved Permanently for https://mamaearth.in/blog/sunscreen/
+15:27:09	Warning: 	Warning moved treated for https://mamaearth.in/blog/sunscreen/ (real one is https://mamaearth.in/blog/wp-content/uploads/2019/10/Sunscreen.jpg)
+15:27:52	Warning: 	Moved Permanently for https://mamaearth.in/blog/sunscreen-benefits/
+15:27:52	Warning: 	File has moved from https://mamaearth.in/blog/sunscreen-benefits/ to https://mamaearth.in/blog/sunscreen-myths-and-facts/
+15:28:36	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=13125
+15:28:36	Warning: 	File has moved from https://mamaearth.in/blog/?p=13125 to https://mamaearth.in/blog/tangled-hair/
+15:28:39	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/i/m/img_6889-with-prob_bjaylguyp3aj3wow.jpg?auto=format&fit=crop&w=332&auto=compress (from https://mamaearth.in/blog/tangled-hair/)
+15:28:40	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/o/n/onion_hair_mask_1.jpg?auto=format&fit=crop&w=683&auto=compress (from https://mamaearth.in/blog/tangled-hair/)
+15:28:41	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/o/n/onion-hair-conditioner-250ml-with-ingredient_2.jpg?auto=format&fit=crop&w=683&auto=compress (from https://mamaearth.in/blog/tangled-hair/)
+15:29:41	Warning: 	Moved Permanently for https://mamaearth.in/blog/makeup-steps/
+15:29:41	Warning: 	File has moved from https://mamaearth.in/blog/makeup-steps/ to https://mamaearth.in/blog/basic-makeup-steps/
+15:29:41	Warning: 	Moved Permanently for https://mamaearth.in/blog/how-to-use-body-wash-2/
+15:29:41	Warning: 	File has moved from https://mamaearth.in/blog/how-to-use-body-wash-2/ to https://mamaearth.in/blog/how-to-use-body-wash/
+15:29:49	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=12920
+15:29:49	Warning: 	File has moved from https://mamaearth.in/blog/?p=12920 to https://mamaearth.in/blog/the-difference-between-keratin-and-smoothing/
+15:30:00	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=18805
+15:30:00	Warning: 	File has moved from https://mamaearth.in/blog/?p=18805 to https://mamaearth.in/blog/curd-for-hair/
+15:31:50	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=15395
+15:31:50	Warning: 	File has moved from https://mamaearth.in/blog/?p=15395 to https://mamaearth.in/blog/how-to-use-almond-oil-for-hair/
+15:32:13	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=20906
+15:32:13	Warning: 	File has moved from https://mamaearth.in/blog/?p=20906 to https://mamaearth.in/blog/zinc-pyrithione-shampoo/
+15:33:13	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=17365
+15:33:13	Warning: 	File has moved from https://mamaearth.in/blog/?p=17365 to https://mamaearth.in/blog/reverse-gray-hair/
+15:33:55	Warning: 	Moved Permanently for https://mamaearth.in/blog/why-should-you-choose-rosemary-oil-for-haircare/
+15:33:55	Warning: 	File has moved from https://mamaearth.in/blog/why-should-you-choose-rosemary-oil-for-haircare/ to https://mamaearth.in/blog/rosemary-oil-for-hair/
+15:35:13	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=12882
+15:35:13	Warning: 	File has moved from https://mamaearth.in/blog/?p=12882 to https://mamaearth.in/blog/foundation-shades/
+15:37:18	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=17327
+15:37:18	Warning: 	File has moved from https://mamaearth.in/blog/?p=17327 to https://mamaearth.in/blog/best-compact-powder-in-india/
+15:37:32	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=12852
+15:37:32	Warning: 	File has moved from https://mamaearth.in/blog/?p=12852 to https://mamaearth.in/blog/beauty-tips-for-girls/
+15:37:43	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/v/i/vitamin-c-oil-moisturizer-with-box-_-ingredients-copy.jpg?auto=format&fit=crop&w=683&auto=compress (from https://mamaearth.in/blog/beauty-tips-for-girls/)
+15:37:48	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=20798
+15:37:48	Warning: 	File has moved from https://mamaearth.in/blog/?p=20798 to https://mamaearth.in/blog/dry-skin-foundation/
+15:38:11	Warning: 	Retry after error 500 (Internal Server Error) at link https://mamaearth.in/product/mamaearth-rose-tinted-100-natural-lip-balm-with-rose-oil-and-castor-oil-2-g-1?utm_source=google-seo&utm_medium=blog&utm_campaign=Blog+Users (from https://mamaearth.in/blog/dry-skin-foundation/)
+15:38:20	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=17941
+15:38:20	Warning: 	File has moved from https://mamaearth.in/blog/?p=17941 to https://mamaearth.in/blog/how-to-use-eyeliner/
+15:40:26	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=17782
+15:40:26	Warning: 	File has moved from https://mamaearth.in/blog/?p=17782 to https://mamaearth.in/blog/foundation-for-oily-skin/
+15:40:51	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=17757
+15:40:51	Warning: 	File has moved from https://mamaearth.in/blog/?p=17757 to https://mamaearth.in/blog/how-to-do-makeup-step-by-step/
+15:41:14	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=17472
+15:41:14	Warning: 	File has moved from https://mamaearth.in/blog/?p=17472 to https://mamaearth.in/blog/dusky-skin-tone/
+15:41:24	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=17468
+15:41:24	Warning: 	File has moved from https://mamaearth.in/blog/?p=17468 to https://mamaearth.in/blog/makeup-tips-for-beginners/
+15:41:35	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=17458
+15:41:35	Warning: 	File has moved from https://mamaearth.in/blog/?p=17458 to https://mamaearth.in/blog/eyeliner-styles/
+15:41:45	Warning: 	Moved Permanently for https://mamaearth.in/blog/benefits-of-niacinamide-serum-for-skin/
+15:41:45	Warning: 	File has moved from https://mamaearth.in/blog/benefits-of-niacinamide-serum-for-skin/ to https://mamaearth.in/blog/benefits-of-niacinamide-for-skin/
+15:42:23	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=15993
+15:42:23	Warning: 	File has moved from https://mamaearth.in/blog/?p=15993 to https://mamaearth.in/blog/waterproof-makeup/
+15:42:34	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=15673
+15:42:34	Warning: 	File has moved from https://mamaearth.in/blog/?p=15673 to https://mamaearth.in/blog/must-have-makeup-products/
+15:43:09	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=15640
+15:43:09	Warning: 	File has moved from https://mamaearth.in/blog/?p=15640 to https://mamaearth.in/blog/concealer-on-face/
+15:43:23	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=15526
+15:43:23	Warning: 	File has moved from https://mamaearth.in/blog/?p=15526 to https://mamaearth.in/blog/nude-makeup/
+15:43:27	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=15521
+15:43:27	Warning: 	File has moved from https://mamaearth.in/blog/?p=15521 to https://mamaearth.in/blog/best-waterproof-foundation/
+15:43:42	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=15500
+15:43:42	Warning: 	File has moved from https://mamaearth.in/blog/?p=15500 to https://mamaearth.in/blog/simple-eye-makeup/
+15:43:56	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=15494
+15:43:56	Warning: 	File has moved from https://mamaearth.in/blog/?p=15494 to https://mamaearth.in/blog/types-of-makeup/
+15:44:01	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=15408
+15:44:01	Warning: 	File has moved from https://mamaearth.in/blog/?p=15408 to https://mamaearth.in/blog/how-to-apply-foundation-on-face/
+15:44:04	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=15150
+15:44:04	Warning: 	File has moved from https://mamaearth.in/blog/?p=15150 to https://mamaearth.in/blog/what-is-concealer/
+15:44:05	Warning: 	Moved Permanently for https://mamaearth.in/blog/beard-growth-tips-to-faster-your-beard-growth/
+15:44:05	Warning: 	File has moved from https://mamaearth.in/blog/beard-growth-tips-to-faster-your-beard-growth/ to https://mamaearth.in/blog/how-to-grow-beard-faster/
+15:44:15	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=14854
+15:44:15	Warning: 	File has moved from https://mamaearth.in/blog/?p=14854 to https://mamaearth.in/blog/types-of-lipstick/
+15:44:34	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27699
+15:44:34	Warning: 	File has moved from https://mamaearth.in/blog/?p=27699 to https://mamaearth.in/blog/one-sided-melasma-during-pregnancy-causes-and-safe-treatments/
+15:44:35	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27957
+15:44:35	Warning: 	File has moved from https://mamaearth.in/blog/?p=27957 to https://mamaearth.in/blog/pregnancy-safe-anti-aging-routine-oily-skin/
+15:44:42	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27977
+15:44:42	Warning: 	File has moved from https://mamaearth.in/blog/?p=27977 to https://mamaearth.in/blog/pregnancy-safe-anti-aging-routine-oily-skin-hinglish/
+15:44:42	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27975
+15:44:42	Warning: 	File has moved from https://mamaearth.in/blog/?p=27975 to https://mamaearth.in/blog/postpartum-fine-lines-aging-vs-dehydration/
+15:44:46	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=25857
+15:44:46	Warning: 	File has moved from https://mamaearth.in/blog/?p=25857 to https://mamaearth.in/blog/natural-beauty-tips/
+15:45:28	Warning: 	Moved Permanently for https://mamaearth.in/blog/5-amazing-reasons-to-apply-curd-on-hair-for-healthy-growth/
+15:45:28	Warning: 	File has moved from https://mamaearth.in/blog/5-amazing-reasons-to-apply-curd-on-hair-for-healthy-growth/ to https://mamaearth.in/blog/how-to-apply-curd-on-hair/
+15:45:36	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=25702
+15:45:36	Warning: 	File has moved from https://mamaearth.in/blog/?p=25702 to https://mamaearth.in/blog/how-to-clean-face-acne/
+15:45:50	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=17765
+15:45:50	Warning: 	File has moved from https://mamaearth.in/blog/?p=17765 to https://mamaearth.in/blog/eye-makeup-step-by-step/
+15:46:01	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=12899
+15:46:01	Warning: 	File has moved from https://mamaearth.in/blog/?p=12899 to https://mamaearth.in/blog/basic-makeup-steps/
+15:46:13	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=17181
+15:46:13	Warning: 	File has moved from https://mamaearth.in/blog/?p=17181 to https://mamaearth.in/blog/how-to-use-concealer-use-of-concealer-in-makeup-mamaearth/
+15:46:27	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=12338
+15:46:27	Warning: 	File has moved from https://mamaearth.in/blog/?p=12338 to https://mamaearth.in/blog/beauty-tips-for-face/
+15:46:29	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/u/b/ubtan-face-wash_1_1_2.jpg?auto=format&fit=crop&w=683&auto=compress (from https://mamaearth.in/blog/beauty-tips-for-face/)
+15:46:30	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/2/_/2_5_2.jpeg?auto=format&fit=crop&w=683&auto=compress (from https://mamaearth.in/blog/beauty-tips-for-face/)
+15:46:30	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/3/_/3_8.jpg?auto=format&fit=crop&w=683&auto=compress (from https://mamaearth.in/blog/beauty-tips-for-face/)
+15:47:15	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=15078
+15:47:15	Warning: 	File has moved from https://mamaearth.in/blog/?p=15078 to https://mamaearth.in/blog/chapped-lips/
+15:47:23	Warning: 	Retry after error 500 (Internal Server Error) at link https://mamaearth.in/product/mamaearth-cherry-tinted-100-natural-lip-balm-with-cherry-and-coconut-oil-2-g-1 (from https://mamaearth.in/blog/chapped-lips/)
+15:47:28	Warning: 	Retry after error 500 (Internal Server Error) at link https://mamaearth.in/product/coco-tinted-100-natural-lip-balm-with-coco-and-vitamin-e-2g (from https://mamaearth.in/blog/chapped-lips/)
+15:48:42	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=7989
+15:48:42	Warning: 	File has moved from https://mamaearth.in/blog/?p=7989 to https://mamaearth.in/blog/best-foundation-for-indian-skin/
+15:48:46	Warning: 	Retry after error 500 (Internal Server Error) at link https://mamaearth.in/product/mamaearth-rose-tinted-100-natural-lip-balm-with-rose-oil-and-castor-oil-2-g (from https://mamaearth.in/blog/best-foundation-for-indian-skin/)
+15:48:46	Warning: 	Moved Permanently for https://mamaearth.in/blog/benefits-of-using-bhringraj-oil-for-stronger-shinier-hair/
+15:48:46	Warning: 	File has moved from https://mamaearth.in/blog/benefits-of-using-bhringraj-oil-for-stronger-shinier-hair/ to https://mamaearth.in/blog/bhringraj-oil-benefits/
+15:50:24	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=23371
+15:50:24	Warning: 	File has moved from https://mamaearth.in/blog/?p=23371 to https://mamaearth.in/blog/calendula-flower/
+15:51:18	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=22065
+15:51:18	Warning: 	File has moved from https://mamaearth.in/blog/?p=22065 to https://mamaearth.in/blog/cetyl-alcohol/
+15:51:51	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=21996
+15:51:51	Warning: 	File has moved from https://mamaearth.in/blog/?p=21996 to https://mamaearth.in/blog/eucalyptus-oil-benefits/
+15:51:51	Error: 	"Not Found" (404) at link https://mamaearth.in/product/buy-charcoal-face-mask?utm_source=google-seo&utm_medium=blog&utm_campaign=Blog+Users (from https://mamaearth.in/blog/eucalyptus-oil-benefits/)
+15:52:05	Error: 	"Not Found" (404) at link https://mamaearth.in/product/buy-charcoal-face-mask (from https://mamaearth.in/blog/eucalyptus-oil-benefits/)
+15:52:22	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=21961
+15:52:22	Warning: 	File has moved from https://mamaearth.in/blog/?p=21961 to https://mamaearth.in/blog/grapeseed-oil/
+15:52:31	Error: 	"Not Found" (404) at link https://mamaearth.in/product/stretch-marks-removal-cream (from https://mamaearth.in/blog/grapeseed-oil/)
+15:52:32	Error: 	"Not Found" (404) at link https://mamaearth.in/product/stretch-marks-removal-cream?utm_source=google-seo&utm_medium=blog&utm_campaign=Blog+Users (from https://mamaearth.in/blog/grapeseed-oil/)
+15:52:51	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=21911
+15:52:51	Warning: 	File has moved from https://mamaearth.in/blog/?p=21911 to https://mamaearth.in/blog/allantoin/
+15:53:33	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=21855
+15:53:33	Warning: 	File has moved from https://mamaearth.in/blog/?p=21855 to https://mamaearth.in/blog/goat-milk-soap/
+15:54:16	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=21784
+15:54:16	Warning: 	File has moved from https://mamaearth.in/blog/?p=21784 to https://mamaearth.in/blog/calendula/
+15:54:45	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=21250
+15:54:45	Warning: 	File has moved from https://mamaearth.in/blog/?p=21250 to https://mamaearth.in/blog/blueberry-benefits-2/
+15:56:07	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=20899
+15:56:07	Warning: 	File has moved from https://mamaearth.in/blog/?p=20899 to https://mamaearth.in/blog/dead-skin-remover-cream/
+15:56:43	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=20782
+15:56:43	Warning: 	File has moved from https://mamaearth.in/blog/?p=20782 to https://mamaearth.in/blog/dry-skin-soap/
+15:56:48	Error: 	"Not Found" (404) at link https://mamaearth.in/product/vitamin-c-nourishing-bathing-soap-with-vitamin-c-and-honey-for-skin-illumination-5x75g?utm_source=google-seo&utm_medium=blog&utm_campaign=Blog+Users (from https://mamaearth.in/blog/dry-skin-soap/)
+15:56:49	Error: 	"Not Found" (404) at link https://mamaearth.in/product/vitamin-c-nourishing-bathing-soap-with-vitamin-c-and-honey-for-skin-illumination-5x75g (from https://mamaearth.in/blog/dry-skin-soap/)
+15:56:49	Error: 	"Not Found" (404) at link https://mamaearth.in/product/tea-tree-nourishing-bathing-soap-with-tea-tree-and-neem-for-skin-purification-5x75g (from https://mamaearth.in/blog/dry-skin-soap/)
+15:56:57	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=18677
+15:56:57	Warning: 	File has moved from https://mamaearth.in/blog/?p=18677 to https://mamaearth.in/blog/best-cream-for-itchy-skin-rash/
+15:57:27	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=9781
+15:57:27	Warning: 	File has moved from https://mamaearth.in/blog/?p=9781 to https://mamaearth.in/blog/citronella-oil-uses-benefits/
+15:57:38	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=15880
+15:57:38	Warning: 	File has moved from https://mamaearth.in/blog/?p=15880 to https://mamaearth.in/blog/clean-teeth/
+15:58:06	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=15198
+15:58:06	Warning: 	File has moved from https://mamaearth.in/blog/?p=15198 to https://mamaearth.in/blog/best-toothpaste/
+15:58:10	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=12437
+15:58:10	Warning: 	File has moved from https://mamaearth.in/blog/?p=12437 to https://mamaearth.in/blog/healthy-teeth/
+15:58:29	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=12029
+15:58:29	Warning: 	File has moved from https://mamaearth.in/blog/?p=12029 to https://mamaearth.in/blog/best-liquid-detergent-for-babies/
+15:58:29	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/f/e/feas_e2hikzccrtagpx45.jpg?auto=format&fit=crop&w=332&auto=compress (from https://mamaearth.in/blog/best-liquid-detergent-for-babies/)
+15:58:32	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/u/b/ubtan-charcoal-face-wash1200x1200_mrvx3mocrl4mlc0b.jpg?auto=format&fit=crop&w=332&auto=compress (from https://mamaearth.in/blog/best-liquid-detergent-for-babies/)
+15:58:36	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/s/p/spotless_skin_combo_oz8cg5fixymkrvzu.jpg?auto=format&fit=crop&w=332&auto=compress (from https://mamaearth.in/blog/best-liquid-detergent-for-babies/)
+15:58:36	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/1/_/1_8tchd77b6aamgryq.jpg?auto=format&fit=crop&w=683&auto=compress (from https://mamaearth.in/blog/best-liquid-detergent-for-babies/)
+15:58:36	Error: 	"Not Found" (404) at link https://mamaearth.in/product/welcome-baby-essential-kit (from https://mamaearth.in/blog/best-liquid-detergent-for-babies/)
+15:58:45	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=11840
+15:58:45	Warning: 	File has moved from https://mamaearth.in/blog/?p=11840 to https://mamaearth.in/blog/best-baby-diapers-in-india/
+15:58:45	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/b/a/baby_essential_hamper_kit_1.jpg?auto=format&fit=crop&w=683&auto=compress (from https://mamaearth.in/blog/best-baby-diapers-in-india/)
+15:58:49	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/d/i/diapers-l-1.jpg?auto=format&fit=crop&w=332&auto=compress (from https://mamaearth.in/blog/best-baby-diapers-in-india/)
+15:58:49	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/m/i/milky-soft-shampoo-1_1.jpg?auto=format&fit=crop&w=683&auto=compress (from https://mamaearth.in/blog/best-baby-diapers-in-india/)
+15:58:49	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/b/a/baby_massage_oil_200_ml__1200x1200__i0oy2adtieurwcls.jpg?auto=format&fit=crop&w=683&auto=compress (from https://mamaearth.in/blog/best-baby-diapers-in-india/)
+15:59:49	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=11422
+15:59:49	Warning: 	File has moved from https://mamaearth.in/blog/?p=11422 to https://mamaearth.in/blog/baby-powder/
+15:59:49	Error: 	"Not Found" (404) at link https://mamaearth.in/product/baby-essential-hamper (from https://mamaearth.in/blog/baby-powder/)
+15:59:49	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/d/u/dusting-powder_300g_with-props_1200x1200__nbm9n3snr7a8y8tw.jpg?auto=format&fit=crop&w=683&auto=compress (from https://mamaearth.in/blog/baby-powder/)
+15:59:49	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/l/o/lotion_props_tmvxrteosfcbmgju.jpg?auto=format&fit=crop&w=683&auto=compress (from https://mamaearth.in/blog/baby-powder/)
+15:59:57	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=11793
+15:59:57	Warning: 	File has moved from https://mamaearth.in/blog/?p=11793 to https://mamaearth.in/blog/blueberry-benefits/
+15:59:57	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/_/m/_milky-soft-body-lotion__1.jpg?auto=format&fit=crop&w=683&auto=compress (from https://mamaearth.in/blog/blueberry-benefits/)
+16:00:01	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/s/h/shampo_props_ky0ozlvydza60eyc.jpg?auto=format&fit=crop&w=683&auto=compress (from https://mamaearth.in/blog/blueberry-benefits/)
+16:00:04	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=11038
+16:00:04	Warning: 	File has moved from https://mamaearth.in/blog/?p=11038 to https://mamaearth.in/blog/mango-benefits-for-skin/
+16:01:07	Warning: 	Moved Permanently for https://mamaearth.in/blog/cold-cream-for-face/
+16:01:07	Warning: 	File has moved from https://mamaearth.in/blog/cold-cream-for-face/ to https://mamaearth.in/blog/what-is-cold-cream-for-face/
+16:01:23	Warning: 	Moved Permanently for https://mamaearth.in/blog/olive-oil-for-hair-benefits/
+16:01:23	Warning: 	File has moved from https://mamaearth.in/blog/olive-oil-for-hair-benefits/ to https://mamaearth.in/product-category/olive-oil-products
+16:04:56	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=11678
+16:04:56	Warning: 	File has moved from https://mamaearth.in/blog/?p=11678 to https://mamaearth.in/blog/how-to-grow-beard-faster/
+16:05:08	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=17893
+16:05:08	Warning: 	File has moved from https://mamaearth.in/blog/?p=17893 to https://mamaearth.in/blog/how-to-make-beard-thicker/
+16:05:27	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=25603
+16:05:27	Warning: 	File has moved from https://mamaearth.in/blog/?p=25603 to https://mamaearth.in/blog/what-is-a-body-mist/
+16:06:02	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=18034
+16:06:02	Warning: 	File has moved from https://mamaearth.in/blog/?p=18034 to https://mamaearth.in/blog/what-is-deodorant/
+16:06:16	Error: 	"Not Found" (404) at link https://mamaearth.in/product/me-floral-eau-de-parfum-live-in-the-moment-50-ml?utm_source=google-seo&utm_medium=blog&utm_campaign=Blog+Users (from https://mamaearth.in/blog/what-is-deodorant/)
+16:06:22	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=12403
+16:06:22	Warning: 	File has moved from https://mamaearth.in/blog/?p=12403 to https://mamaearth.in/blog/best-body-spray-for-men-in-india/
+16:06:23	Error: 	"Not Found" (404) at link https://mamaearth.in/product/me-white-musk-eau-de-parfum-for-a-fragrance-closest-to-your (from https://mamaearth.in/blog/best-body-spray-for-men-in-india/)
+16:06:27	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=15203
+16:06:27	Warning: 	File has moved from https://mamaearth.in/blog/?p=15203 to https://mamaearth.in/blog/body-spray-for-women/
+16:06:46	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=15484
+16:06:46	Warning: 	File has moved from https://mamaearth.in/blog/?p=15484 to https://mamaearth.in/blog/how-to-get-acne-free-glowing-skin-naturally/
+16:06:49	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=17508
+16:06:49	Warning: 	File has moved from https://mamaearth.in/blog/?p=17508 to https://mamaearth.in/blog/acne-serum/
+16:07:12	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=9481
+16:07:12	Warning: 	File has moved from https://mamaearth.in/blog/?p=9481 to https://mamaearth.in/blog/pimples-on-face/
+16:07:31	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=9791
+16:07:31	Warning: 	File has moved from https://mamaearth.in/blog/?p=9791 to https://mamaearth.in/blog/acne-marks-vs-acne-scars/
+16:07:31	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/t/e/tea-tree-face-wash-1.jpg?auto=format&fit=crop&w=683&auto=compress (from https://mamaearth.in/blog/acne-marks-vs-acne-scars/)
+16:07:31	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/v/i/vitamin_c_face_toner_1.jpg?auto=format&fit=crop&w=683&auto=compress (from https://mamaearth.in/blog/acne-marks-vs-acne-scars/)
+16:07:31	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/s/k/skin-correct-face-serum-with-ingredient_1.jpg?auto=format&fit=crop&w=683&auto=compress (from https://mamaearth.in/blog/acne-marks-vs-acne-scars/)
+16:07:35	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=9494
+16:07:35	Warning: 	File has moved from https://mamaearth.in/blog/?p=9494 to https://mamaearth.in/blog/difference-between-acne-and-pimples/
+16:07:38	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=9491
+16:07:38	Warning: 	File has moved from https://mamaearth.in/blog/?p=9491 to https://mamaearth.in/blog/best-acne-scar-removal-cream/
+16:07:38	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/b/y/bye-bye-acne-face-cream_1.jpg?auto=format&fit=crop&w=683&auto=compress (from https://mamaearth.in/blog/best-acne-scar-removal-cream/)
+16:07:41	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=18152
+16:07:41	Warning: 	File has moved from https://mamaearth.in/blog/?p=18152 to https://mamaearth.in/blog/sabse-acha-shampoo-konsa-hai/
+16:07:43	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/अच्छा-शैंपू/ (from https://mamaearth.in/blog/sabse-acha-shampoo-konsa-hai/)
+16:07:43	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/शैंपू/ (from https://mamaearth.in/blog/sabse-acha-shampoo-konsa-hai/)
+16:07:43	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/शैंपू-कंडीशनर/ (from https://mamaearth.in/blog/sabse-acha-shampoo-konsa-hai/)
+16:07:43	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/शैंपू-के-नाम/ (from https://mamaearth.in/blog/sabse-acha-shampoo-konsa-hai/)
+16:07:43	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/शैंपू-कैसे-बनता-है/ (from https://mamaearth.in/blog/sabse-acha-shampoo-konsa-hai/)
+16:07:43	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=18324
+16:07:43	Warning: 	File has moved from https://mamaearth.in/blog/?p=18324 to https://mamaearth.in/blog/cleanser-for-dry-skin/
+16:08:02	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27709
+16:08:02	Warning: 	File has moved from https://mamaearth.in/blog/?p=27709 to https://mamaearth.in/blog/left-cheek-pigmentation-sleep-pattern-causes-hinglish-2/
+16:08:04	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=19517
+16:08:04	Warning: 	File has moved from https://mamaearth.in/blog/?p=19517 to https://mamaearth.in/blog/face-toner-oily-skin-ke-liya/
+16:08:30	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/फेस-टोनर/ (from https://mamaearth.in/blog/face-toner-oily-skin-ke-liya/)
+16:08:30	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/फेस-टोनर-ऑयली-स्किन/ (from https://mamaearth.in/blog/face-toner-oily-skin-ke-liya/)
+16:08:30	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=19513
+16:08:30	Warning: 	File has moved from https://mamaearth.in/blog/?p=19513 to https://mamaearth.in/blog/gel-base-moisturizer/
+16:08:38	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/ऑयली-स्किन/ (from https://mamaearth.in/blog/gel-base-moisturizer/)
+16:08:38	Error: 	"Error when decompressing" (-1) at link https://mamaearth.in/blog/tag/जेल-आधारित-मॉइस्चराइजर/ (from https://mamaearth.in/blog/gel-base-moisturizer/)
+16:08:38	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=14628
+16:08:38	Warning: 	File has moved from https://mamaearth.in/blog/?p=14628 to https://mamaearth.in/blog/best-bath-soap/
+16:08:38	Error: 	"Not Found" (404) at link https://mamaearth.in/product/natural-nourishing-bathing-soaps-5x75g (from https://mamaearth.in/blog/best-bath-soap/)
+16:08:38	Error: 	"Not Found" (404) at link https://mamaearth.in/product/coco-nourishing-bathing-soap-with-coffee-cocoa-5-75g (from https://mamaearth.in/blog/best-bath-soap/)
+16:08:47	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=11159
+16:08:47	Warning: 	File has moved from https://mamaearth.in/blog/?p=11159 to https://mamaearth.in/blog/neem-soap/
+16:09:50	Error: 	"Not Found" (404) at link https://mamaearth.in/product/mamaearth-me-eau-de-parfum-for-a-fragrance-as-unique-as-you-50-ml (from https://mamaearth.in/blog/neem-soap/)
+16:09:54	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=14795
+16:09:54	Warning: 	File has moved from https://mamaearth.in/blog/?p=14795 to https://mamaearth.in/blog/which-soap-is-best-for-skin-whitening/
+16:10:10	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=18341
+16:10:10	Warning: 	File has moved from https://mamaearth.in/blog/?p=18341 to https://mamaearth.in/blog/clear-skin-cream/
+16:10:37	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=17788
+16:10:37	Warning: 	File has moved from https://mamaearth.in/blog/?p=17788 to https://mamaearth.in/blog/remove-dark-spots-pimples-naturally/
+16:10:53	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=15449
+16:10:53	Warning: 	File has moved from https://mamaearth.in/blog/?p=15449 to https://mamaearth.in/blog/what-causes-dark-spots-on-face/
+16:11:05	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=13517
+16:11:05	Warning: 	File has moved from https://mamaearth.in/blog/?p=13517 to https://mamaearth.in/blog/cream-for-dark-spots-on-face/
+16:11:19	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=11712
+16:11:19	Warning: 	File has moved from https://mamaearth.in/blog/?p=11712 to https://mamaearth.in/blog/how-to-remove-sun-tan-from-face/
+16:11:19	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/w/e/wedding-kit-_1200x1200_1_gihldmqzgk4fkgsh.jpg?auto=format&fit=crop&w=683&auto=compress (from https://mamaearth.in/blog/how-to-remove-sun-tan-from-face/)
+16:11:19	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/u/b/ubtan-sunscreen-body-lotion_1.jpg?auto=format&fit=crop&w=683&auto=compress (from https://mamaearth.in/blog/how-to-remove-sun-tan-from-face/)
+16:11:23	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=9441
+16:11:23	Warning: 	File has moved from https://mamaearth.in/blog/?p=9441 to https://mamaearth.in/blog/remove-dark-spots-on-face/
+16:11:58	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=9942
+16:11:58	Warning: 	File has moved from https://mamaearth.in/blog/?p=9942 to https://mamaearth.in/blog/fine-lines-on-face/
+16:11:58	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/r/e/retinol-face-wash-1_8_klmskhukdqnhun1h.jpg?auto=format&fit=crop&w=332&auto=compress (from https://mamaearth.in/blog/fine-lines-on-face/)
+16:11:58	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/r/e/retinol_face_mask.jpg?auto=format&fit=crop&w=683&auto=compress (from https://mamaearth.in/blog/fine-lines-on-face/)
+16:12:02	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/r/e/retinol-face-serum_2_7jlf6c4tshkzxxx5.jpg?auto=format&fit=crop&w=683&auto=compress (from https://mamaearth.in/blog/fine-lines-on-face/)
+16:12:02	Error: 	"Gone" (410) at link https://honasa-mamaearth-production.imgix.net/r/e/retinol-night-cream-1_1_bf3clpgk1y3nzzr9.jpg?auto=format&fit=crop&w=683&auto=compress (from https://mamaearth.in/blog/fine-lines-on-face/)
+16:12:22	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=18180
+16:12:22	Warning: 	File has moved from https://mamaearth.in/blog/?p=18180 to https://mamaearth.in/blog/oily-skin-face-wash/
+16:13:03	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=17908
+16:13:03	Warning: 	File has moved from https://mamaearth.in/blog/?p=17908 to https://mamaearth.in/blog/what-is-biotin/
+16:13:29	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=10083
+16:13:29	Warning: 	File has moved from https://mamaearth.in/blog/?p=10083 to https://mamaearth.in/blog/increase-hair-density/
+16:14:02	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=9969
+16:14:02	Warning: 	File has moved from https://mamaearth.in/blog/?p=9969 to https://mamaearth.in/blog/keratin/
+16:14:39	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=11644
+16:14:39	Warning: 	File has moved from https://mamaearth.in/blog/?p=11644 to https://mamaearth.in/blog/which-oil-is-best-for-hair-growth-and-thickness/
+16:14:55	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=9267
+16:14:55	Warning: 	File has moved from https://mamaearth.in/blog/?p=9267 to https://mamaearth.in/blog/hair-fall-treatment/
+16:15:26	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=14974
+16:15:26	Warning: 	File has moved from https://mamaearth.in/blog/?p=14974 to https://mamaearth.in/blog/how-to-control-hair-fall-for-women/
+16:15:33	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=14560
+16:15:33	Warning: 	File has moved from https://mamaearth.in/blog/?p=14560 to https://mamaearth.in/blog/how-to-increase-hair-growth/
+16:15:38	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=18118
+16:15:38	Warning: 	File has moved from https://mamaearth.in/blog/?p=18118 to https://mamaearth.in/blog/summer-body-lotion/
+16:16:06	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=18468
+16:16:06	Warning: 	File has moved from https://mamaearth.in/blog/?p=18468 to https://mamaearth.in/blog/anti-aging-face-wash/
+16:16:20	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=18515
+16:16:20	Warning: 	File has moved from https://mamaearth.in/blog/?p=18515 to https://mamaearth.in/blog/anti-aging-serum/
+16:16:29	Warning: 	Retry after error 500 (Internal Server Error) at link https://mamaearth.in/product/mamaearth-rose-tinted-100-natural-lip-balm-with-rose-oil-and-castor-oil-2-g-1 (from https://mamaearth.in/blog/sabse-acchi-lipstick/)
+16:16:29	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=18381
+16:16:29	Warning: 	File has moved from https://mamaearth.in/blog/?p=18381 to https://mamaearth.in/blog/dry-skin-moisturizer/
+16:16:48	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=18424
+16:16:48	Warning: 	File has moved from https://mamaearth.in/blog/?p=18424 to https://mamaearth.in/blog/combination-skin-moisturizer/
+16:17:09	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=18727
+16:17:09	Warning: 	File has moved from https://mamaearth.in/blog/?p=18727 to https://mamaearth.in/blog/types-of-hair/
+16:17:29	Warning: 	Retry after error 500 (Internal Server Error) at link https://mamaearth.in/product/ajax-loader.gif (from https://mamaearth.in/product/tea-tree-face-wash)
+16:17:31	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27691
+16:17:31	Warning: 	File has moved from https://mamaearth.in/blog/?p=27691 to https://mamaearth.in/blog/budget-friendly-non-sticky-sunscreen-for-dusty-cities-2/
+16:18:23	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=28178
+16:18:23	Warning: 	File has moved from https://mamaearth.in/blog/?p=28178 to https://mamaearth.in/blog/double-cleansing-water-resistant-sunscreen-guide-hinglish/
+16:18:23	Warning: 	Retry after error 500 (Internal Server Error) at link https://mamaearth.in/product/ubtan-face-wash-with-turmeric-saffron-for-tan-removal-100-ml (from https://mamaearth.in/blog/double-cleansing-water-resistant-sunscreen-guide-hinglish/)
+16:18:43	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27695
+16:18:43	Warning: 	File has moved from https://mamaearth.in/blog/?p=27695 to https://mamaearth.in/blog/consequences-of-inconsistent-daily-sunscreen-use-2/
+16:18:48	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27686
+16:18:48	Warning: 	File has moved from https://mamaearth.in/blog/?p=27686 to https://mamaearth.in/blog/natural-sunscreen-safe-alternatives/
+16:19:03	Warning: 	Retry after error 500 (Internal Server Error) at link https://mamaearth.in/product/rice-sunscreen-gel (from https://mamaearth.in/blog/best-brightening-matte-sunscreen-acne-prone-skin/)
+16:19:03	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27772
+16:19:03	Warning: 	File has moved from https://mamaearth.in/blog/?p=27772 to https://mamaearth.in/blog/budget-sunscreen-routine-for-freckles-under-500/
+16:19:03	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27791
+16:19:03	Warning: 	File has moved from https://mamaearth.in/blog/?p=27791 to https://mamaearth.in/blog/pregnancy-safe-serum-fade-sunspots-freckles-8-weeks/
+16:19:03	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27436
+16:19:03	Warning: 	File has moved from https://mamaearth.in/blog/?p=27436 to https://mamaearth.in/blog/top-10-dry-skin-winter-face-cream/
+16:19:52	Warning: 	Moved Permanently for https://mamaearth.in/blog/how-to-reapply-sunscreen-over-makeup/
+16:19:52	Warning: 	File has moved from https://mamaearth.in/blog/how-to-reapply-sunscreen-over-makeup/ to https://mamaearth.in/blog/how-to-reapply-sunscreen-over-makeup-2026/
+16:19:55	Warning: 	Moved Permanently for https://mamaearth.in/blog/sunscreen-for-sensitive-skin/
+16:19:55	Warning: 	File has moved from https://mamaearth.in/blog/sunscreen-for-sensitive-skin/ to https://mamaearth.in/blog/best-sunscreen-for-sensitive-skin-2026/
+16:20:10	Error: 	Exit requested by shell or user
+16:20:10	Warning: 	File not added due to mirror cancel: https://mamaearth.in/blog/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmamaearth.in%2Fblog%2Fwinter-skincare-routine-for-oily-skin%2F&format=xml
+16:20:10	Warning: 	Moved Permanently for https://mamaearth.in/blog/?p=27398
+16:20:10	Warning: 	File has moved from https://mamaearth.in/blog/?p=27398 to https://mamaearth.in/blog/winter-face-cream-for-dry-skin/
+16:20:15	Error: 	Exit requested by shell or user
+16:20:15	Error: 	"" (-1) at link https://mamaearth.in/blog/organic-apple-cider-vinegar-the-wonder-liquid-for-women/ (from https://mamaearth.in/blog/page/54/)
+16:20:15	Error: 	Exit requested by shell or user
+
+HTTrack Website Copier/3.49-2 mirror complete in 2 hours 31 minutes 48 seconds : 18611 links scanned, 17314 files written (3585924859 bytes overall) [2052293884 bytes received at 225328 bytes/sec], 1900444602 bytes transferred using HTTP compression in 8189 files, ratio 17%, 10.5 requests per connection
+(131 errors, 457 warnings, 0 messages)
+* * MIRROR ABORTED! * *
+The current temporary cache is required for any update operation and only contains data downloaded during the present aborted session.
+The former cache might contain more complete information; if you do not want to lose that information, you have to restore it and delete the current cache.
+This can easily be done here by erasing the hts-cache/new.* files]

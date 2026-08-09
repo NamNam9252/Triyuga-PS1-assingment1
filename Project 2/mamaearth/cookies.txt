@@ -1,0 +1,17 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+mamaearth.in	TRUE	/blog/wp-content/plugins	FALSE	1999999999	wordpress_248eaad698aa08efece82bf90dacaf7b	%20
+mamaearth.in	TRUE	/blog/wp-content/plugins	FALSE	1999999999	wordpress_sec_248eaad698aa08efece82bf90dacaf7b	%20
+mamaearth.in	TRUE	/blog/wp-admin	FALSE	1999999999	wordpress_248eaad698aa08efece82bf90dacaf7b	%20
+mamaearth.in	TRUE	/blog/wp-admin	FALSE	1999999999	wordpress_sec_248eaad698aa08efece82bf90dacaf7b	%20
+mamaearth.in	TRUE	/blog/	FALSE	1999999999	wordpress_test_cookie	WP%20Cookie%20check
+mamaearth.in	TRUE	/blog/	FALSE	1999999999	wordpress_logged_in_248eaad698aa08efece82bf90dacaf7b	%20
+mamaearth.in	TRUE	/blog/	FALSE	1999999999	wp-settings-0	%20
+mamaearth.in	TRUE	/blog/	FALSE	1999999999	wp-settings-time-0	%20
+mamaearth.in	TRUE	/blog/	FALSE	1999999999	wordpress_248eaad698aa08efece82bf90dacaf7b	%20
+mamaearth.in	TRUE	/blog/	FALSE	1999999999	wordpress_sec_248eaad698aa08efece82bf90dacaf7b	%20
+mamaearth.in	TRUE	/blog/	FALSE	1999999999	wordpressuser_248eaad698aa08efece82bf90dacaf7b	%20
+mamaearth.in	TRUE	/blog/	FALSE	1999999999	wordpresspass_248eaad698aa08efece82bf90dacaf7b	%20
+mamaearth.in	TRUE	/blog/	FALSE	1999999999	wp-postpass_248eaad698aa08efece82bf90dacaf7b	%20
+mamaearth.in	TRUE	/	FALSE	1999999999	__cf_bm	QvBfO3JZZ364T6h5NYWROHZbBMNj.cYu9dDSxWuXyQo-1781777982.222009-1.0.1.1-SzOM80EiqOe7drbS6tFW_j5qdCK7kH4X3Mom8lHvEvDgGlFaUtSKefZrLWCjSEP0aAvaDK0DELvQU3tSMoHNgoRQJHbK7lAxAT0sdYysGvFy3vkj6DsQUsjYcqhg1IBy
+
